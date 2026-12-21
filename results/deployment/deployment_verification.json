@@ -1,0 +1,26 @@
+{
+  "input_normalization_max_abs_error": 0.0,
+  "output_denormalization_max_abs_error": 3.725290298461914e-09,
+  "input_scaled_count_max": 0.009999989531934261,
+  "golden_shapes": {
+    "input_counts": [
+      64,
+      21
+    ],
+    "input_normalized": [
+      64,
+      21
+    ],
+    "output_normalized": [
+      1,
+      2
+    ],
+    "output_physical": [
+      1,
+      2
+    ]
+  },
+  "checkpoint_pt_sha256": "a5f730d7989a0237ccfa8d74e5e837b8f5c2cfa6afd7acb6e35aafb5e4bc0d91",
+  "checkpoint_onnx_sha256": "fe606ce9fff6a8e3afc74e5b8d47d9eff6ae53c80d933af0fdeaa4a72e800e05",
+  "note": "Stage-2 read-only check of copied golden vectors. Historical Stage-1 hash comparison showed the PT checkpoint matches the Phase-3/4 session-3 model."
+}

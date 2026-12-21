@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local data and generated outputs
+data/
+*.nwb
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pt
+*.pth
+*.onnx
+*.bin
+*.log
+*.mp4
+*.bak
+*.pre_repair_*
+
+# Local build trees
+cpp/build/
+cpp/build_phase8/
+build_phase8/
+CMakeFiles/
+CMakeCache.txt
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Selected historical evidence and deployment artifacts are tracked explicitly.
+!deployment/models/
+!deployment/models/*.pt
+!deployment/models/*.onnx
+!deployment/normalization/
+!deployment/normalization/*.bin
+!deployment/golden/
+!deployment/golden/*
+!results/streaming/phase8_demo/
+!results/streaming/phase8_demo/*
+!results/streaming/system_benchmarks_20261010_121211/
+!results/streaming/system_benchmarks_20261010_121211/**

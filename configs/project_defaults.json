@@ -1,0 +1,88 @@
+{
+  "dataset": {
+    "dandiset_id": "000404",
+    "version": "0.230605.2024",
+    "raw_root": "data/raw/000404",
+    "processed_root": "data/processed",
+    "artifact_root": "data/artifacts",
+    "report_root": "data/reports"
+  },
+  "phase2": {
+    "target_rate_hz": 50.0,
+    "window_bins": 64,
+    "random_seed": 42,
+    "train_fraction": 0.70,
+    "val_fraction": 0.15,
+    "test_fraction": 0.15,
+    "legacy_count_scaling": true,
+    "unit_policy": "legacy_no_conversion"
+  },
+  "phase3_4": {
+    "seed": 42,
+    "batch_size": 256,
+    "num_workers": 0,
+    "max_epochs": 15,
+    "early_stopping_patience": 3,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "grad_clip_norm": 1.0,
+    "ridge_history_bins": 16,
+    "ridge_alpha": 1.0,
+    "latency_warmup": 50,
+    "latency_iters": 300,
+    "deadline_ms": 20.0,
+    "evaluation_protocol": "phase3_4_final_v3_integrity_controls",
+    "primary_model": "TCN-V1",
+    "models": [
+      "Mean Velocity",
+      "Ridge",
+      "MLP",
+      "GRU",
+      "LSTM",
+      "TCN-Small",
+      "TCN-V1",
+      "Causal Transformer",
+      "TCN-Attention"
+    ]
+  },
+  "phase5": {
+    "seed": 42,
+    "context_bins": [16, 32, 64],
+    "channel_fractions": [0.5, 0.25],
+    "channel_subset_seeds": [42, 43, 44],
+    "train_seed": 42,
+    "max_epochs": 15,
+    "patience": 3,
+    "min_delta": 1e-07,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "grad_clip": 1.0,
+    "dropout": 0.1,
+    "tcn_sizes": [32, 64, 64, 64],
+    "kernel_size": 3,
+    "num_workers": 0,
+    "bootstrap_reps": 10000,
+    "deadline_ms": 20.0,
+    "protocol": "phase5_tcn_ablation_v1_context_channel_subject_session_holdout"
+  },
+  "deployment": {
+    "subject": "monk_j",
+    "session": "sub-monk-j_ses-session3",
+    "model": "TCN-V1",
+    "channels": 21,
+    "window_bins": 64,
+    "opset": 18,
+    "input_name": "input",
+    "output_name": "velocity"
+  },
+  "streaming": {
+    "rate_hz": 50.0,
+    "dt_s": 0.02,
+    "window_bins": 64,
+    "deadline_ms": 20.0,
+    "neural_port": 5005,
+    "truth_port": 5007,
+    "viz_neural_port": 5008
+  }
+}

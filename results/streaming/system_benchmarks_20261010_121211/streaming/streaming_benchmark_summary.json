@@ -1,0 +1,243 @@
+{
+  "protocol": "phase8 UDP protocol / deployed C++ ONNX Runtime CPU server",
+  "benchmark_kind": "paced replay system-load test; repeated held-out trial chains may be included",
+  "environment": {
+    "timestamp_local": "2026-10-10 14:04:18+0530",
+    "platform": "Linux-7.2.8-arch1-2-x86_64-with-glibc2.44",
+    "machine": "x86_64",
+    "processor": "",
+    "python": "3.11.14 (main, Feb  8 2026, 00:52:05) [GCC 15.2.1 20251112]",
+    "logical_cpu_count": 4,
+    "rate_hz": 50.0,
+    "deadline_ms": 20.0,
+    "cycles_requested": 30000,
+    "cycles_observed": 30000,
+    "nominal_duration_s": 600.0,
+    "wall_duration_s_including_resets": 620.8436441630038,
+    "observed_inferences_per_wall_second": 48.321345127797485,
+    "onnx_model": "<LOCAL_HOME>/Research/Real-time Causal Intracortical Neural Decoder/realtime-neural-decoder/deployment/model/tcn_v1.onnx",
+    "server_binary": "<LOCAL_HOME>/Research/Real-time Causal Intracortical Neural Decoder/realtime-neural-decoder/cpp/build_phase8/nrd_stream_server",
+    "ports": {
+      "neural": 35625,
+      "telemetry": 35626
+    }
+  },
+  "integrity": {
+    "expected_cycles": 30000,
+    "observed_output_rows": 30000,
+    "sequence_contiguous": true,
+    "source_order_matches": true,
+    "packet_sequence_gaps": 0,
+    "duplicate_sequences": 0,
+    "outputs_missing": 0,
+    "outputs_extra": 0,
+    "deadline_misses": 0,
+    "deadline_miss_rate": 0.0,
+    "deadline_us": 20000.0,
+    "server_summary": {
+      "packets": 30000,
+      "bad_packets": 0,
+      "resets": 345,
+      "deadline_us": 20000.0,
+      "deadline_misses": 0,
+      "inference_p50_us": 710.9375,
+      "inference_p99_us": 1257.81833,
+      "inference_max_us": 5624.878,
+      "e2e_p50_us": 902.709,
+      "e2e_p99_us": 1595.82099,
+      "e2e_max_us": 6286.16
+    }
+  },
+  "inference_latency_us": {
+    "n": 30000,
+    "mean": 672.6840746666668,
+    "std": 221.32621210856436,
+    "min": 295.33,
+    "p50": 710.9375,
+    "p90": 926.6115000000003,
+    "p95": 1010.7561999999999,
+    "p99": 1257.8183299999987,
+    "p99_9": 1984.045881000057,
+    "max": 5624.878
+  },
+  "send_to_inference_completion_us": {
+    "n": 30000,
+    "mean": 859.0647129333333,
+    "std": 276.4278741586621,
+    "min": 363.76,
+    "p50": 902.7090000000001,
+    "p90": 1142.5723,
+    "p95": 1262.9062999999999,
+    "p99": 1595.8209899999977,
+    "p99_9": 2884.508122000039,
+    "max": 6286.16
+  },
+  "inference_latency_jitter_us": {
+    "n": 29999,
+    "mean": 155.42230617687258,
+    "std": 189.7978042879915,
+    "min": 0.0009999999999763531,
+    "p50": 89.52700000000004,
+    "p90": 383.6686000000001,
+    "p95": 497.3263999999997,
+    "p99": 763.1617600000004,
+    "p99_9": 1720.9439560000058,
+    "max": 5070.032999999999
+  },
+  "server_completion_period_us_within_segments": {
+    "n": 29654,
+    "mean": 19999.878140621837,
+    "std": 363.2893427082469,
+    "min": 12755.577,
+    "p50": 19999.6795,
+    "p90": 20338.726700000003,
+    "p95": 20469.373649999998,
+    "p99": 20938.113090000003,
+    "p99_9": 22541.790355,
+    "max": 27482.228
+  },
+  "server_reset_gap_completion_intervals_us": {
+    "n": 345,
+    "mean": 80388.41253333332,
+    "std": 337.6037597875442,
+    "min": 78628.196,
+    "p50": 80361.928,
+    "p90": 80777.8486,
+    "p95": 80905.2746,
+    "p99": 81146.49220000001,
+    "p99_9": 81659.358512,
+    "max": 81692.452
+  },
+  "server_completion_period_all_intervals_us": {
+    "n": 29999,
+    "mean": 20694.36943584786,
+    "std": 6449.042068436878,
+    "min": 12755.577,
+    "p50": 20000.847,
+    "p90": 20361.2106,
+    "p95": 20514.004,
+    "p99": 80076.00921999999,
+    "p99_9": 80803.90015000003,
+    "max": 81692.452
+  },
+  "server_period_jitter": {
+    "nominal_period_us": 20000.0,
+    "steady_state_signed_error_us": {
+      "n": 29654,
+      "mean": -0.12185937816145982,
+      "std": 363.2893427082469,
+      "min": -7244.423000000001,
+      "p50": -0.3204999999998108,
+      "p90": 338.72670000000113,
+      "p95": 469.37364999999943,
+      "p99": 938.113090000003,
+      "p99_9": 2541.7903550000015,
+      "max": 7482.227999999999
+    },
+    "steady_state_absolute_error_us": {
+      "n": 29654,
+      "mean": 208.01552815808998,
+      "std": 297.83761044175,
+      "min": 0.005000000001018634,
+      "p50": 109.53299999999945,
+      "p90": 489.51390000000106,
+      "p95": 653.8897999999989,
+      "p99": 1408.09736,
+      "p99_9": 3026.1938800000225,
+      "max": 7482.227999999999
+    },
+    "std_steady_state_period_error_us": 363.2893427082469,
+    "jitter_definition": "within-segment completion interval minus nominal input period; reset/seed gap intervals are separately reported"
+  },
+  "sender_pacing": {
+    "within_segment_inter_send_us": {
+      "n": 29654,
+      "mean": 20000.019144499896,
+      "std": 136.87085493274242,
+      "min": 16643.838,
+      "p50": 20000.029,
+      "p90": 20001.7337,
+      "p95": 20003.7661,
+      "p99": 20209.27073,
+      "p99_9": 21514.449420000037,
+      "max": 23353.865
+    },
+    "send_lateness_vs_schedule_us": {
+      "n": 29654,
+      "mean": 14.030625210764146,
+      "std": 101.70275413907959,
+      "min": 1.795,
+      "p50": 4.565,
+      "p90": 5.967,
+      "p95": 8.50535,
+      "p99": 231.08225000000138,
+      "p99_9": 1540.7066150000142,
+      "max": 3665.699
+    },
+    "absolute_period_error_us": {
+      "n": 29654,
+      "mean": 18.720193936737033,
+      "std": 135.5845633444146,
+      "min": 0.0,
+      "p50": 0.6179999999985739,
+      "p90": 3.694999999999709,
+      "p95": 19.90024999999891,
+      "p99": 631.9534500000017,
+      "p99_9": 1819.1696580000862,
+      "max": 3356.1620000000003
+    },
+    "std_period_error_us": 136.87085493274242,
+    "period_definition": "only NRD1 packets within each seeded segment; segment-reset gaps excluded"
+  },
+  "resource_usage_samples": {
+    "n_samples": 615,
+    "server_cpu_percent_one_core": {
+      "n": 615,
+      "mean": 3.4939911427119448,
+      "std": 0.7464069309747747,
+      "min": 0.9997433838720302,
+      "p50": 3.9212033904236563,
+      "p90": 3.9999658235014826,
+      "p95": 4.902406615256109,
+      "p99": 4.999884221581907,
+      "p99_9": 4.999979878878518,
+      "max": 4.999990765007927
+    },
+    "server_rss_bytes": {
+      "n": 615,
+      "mean": 36354590.803252034,
+      "std": 258634.7497268664,
+      "min": 35966976.0,
+      "p50": 36380672.0,
+      "p90": 36667392.0,
+      "p95": 36679680.0,
+      "p99": 36691394.56,
+      "p99_9": 36691968.0,
+      "max": 36691968.0
+    },
+    "peak_sampled_server_rss_bytes": 36691968,
+    "note": "sampled at approximately 1 Hz; not a hardware performance counter"
+  },
+  "streamed_subset_accuracy_diagnostic_not_primary_ml_result": {
+    "n_stream_rows_including_replays": 30000,
+    "mean_axis_pearson_r": 0.9925856959960823,
+    "vx_pearson_r": 0.9937792230351187,
+    "vy_pearson_r": 0.9913921689570458,
+    "R2": 0.9841872324265497,
+    "RMSE": 0.0033272932774005073,
+    "MAE": 0.0025461381409381755,
+    "max_abs_error": 0.01924901126015091
+  },
+  "cpp_vs_saved_python_reference": {
+    "max_abs_error": 2.282789229868243e-08,
+    "RMSE": 3.667116671965958e-09,
+    "MAE": 2.523154260067217e-09
+  },
+  "interpretation_limits": [
+    "Stream timing includes same-host UDP send-to-inference-completion latency; it is not a remote network latency measurement.",
+    "At 30,000 cycles and 50 Hz, the nominal workload is 10 minutes; reset gaps add a small amount of wall time.",
+    "Cyclic replays are used only to sustain runtime load if the contiguous test chains are shorter than the requested run.",
+    "Repeated replay rows are not independent ML observations and must not be used to inflate accuracy sample size.",
+    "20 ms is the chosen cycle deadline; report observed misses rather than assuming real-time success."
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "generated_local": "2026-10-10 14:04:19+0530",
+  "platform": "Linux-7.2.8-arch1-2-x86_64-with-glibc2.44",
+  "run_directory": "<LOCAL_HOME>/Research/Real-time Causal Intracortical Neural Decoder/realtime-neural-decoder/results/system_benchmarks/20261010_121211",
+  "phase5_acceptance_source": {
+    "protocol": "phase5_tcn_ablation_v1_context_channel_subject_session_holdout",
+    "phase": "Phase 5 \u2014 temporal-context and channel-reduction ablations",
+    "phase2_sessions_found": 13,
+    "phase2_audit_pass": true,
+    "expected_ablation_runs": 117,
+    "completed_ablation_runs": 117,
+    "expected_context_runs": 39,
+    "completed_context_runs": 39,
+    "expected_channel_subset_runs": 78,
+    "completed_channel_subset_runs": 78,
+    "ablation_failures_recorded": 0,
+    "existing_phase3_4_benchmark_audit_status": "PASS_CSV_STRUCTURE_METRICS",
+    "all_planned_ablation_runs_completed": true,
+    "interpretation_note": "No universal superiority claim is made; compare paired session-level metrics and CIs. Windows are not independent experimental units.",
+    "deployment_note": "Latency values from Kaggle are not a substitute for local C++/ONNX sustained streaming benchmark."
+  },
+  "phase5_ablation_metric_rows": 117,
+  "phase3_4_experiment_rows_visible": 117,
+  "pytorch_onnx_equivalence": {
+    "model": "TCN-V1",
+    "channels": 21,
+    "window_bins": 64,
+    "parameters": 76066,
+    "parity_samples": 256,
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "onnx_input_name": "input",
+    "onnx_output_name": "velocity",
+    "onnx_input_shape": [
+      1,
+      64,
+      21
+    ],
+    "onnx_output_shape": [
+      1,
+      2
+    ],
+    "normalized_output_max_abs_error": 7.152557373046875e-07,
+    "normalized_output_rmse": 1.40995922492948e-07,
+    "physical_output_max_abs_error": 1.8764817255600974e-08,
+    "physical_output_rmse": 3.9128971174307026e-09,
+    "tolerance_max_abs": 1e-05,
+    "pass": true
+  },
+  "streaming_integrity": {
+    "expected_cycles": 30000,
+    "observed_output_rows": 30000,
+    "sequence_contiguous": true,
+    "source_order_matches": true,
+    "packet_sequence_gaps": 0,
+    "duplicate_sequences": 0,
+    "outputs_missing": 0,
+    "outputs_extra": 0,
+    "deadline_misses": 0,
+    "deadline_miss_rate": 0.0,
+    "deadline_us": 20000.0,
+    "server_summary": {
+      "packets": 30000,
+      "bad_packets": 0,
+      "resets": 345,
+      "deadline_us": 20000.0,
+      "deadline_misses": 0,
+      "inference_p50_us": 710.9375,
+      "inference_p99_us": 1257.81833,
+      "inference_max_us": 5624.878,
+      "e2e_p50_us": 902.709,
+      "e2e_p99_us": 1595.82099,
+      "e2e_max_us": 6286.16
+    }
+  },
+  "streaming_cpp_vs_reference": {
+    "max_abs_error": 2.282789229868243e-08,
+    "RMSE": 3.667116671965958e-09,
+    "MAE": 2.523154260067217e-09
+  },
+  "legacy_phase8_analyzer": {
+    "packets": 30000,
+    "expected_packets": 30000,
+    "source_order_exact": true,
+    "duplicate_sequences": 0,
+    "sequence_breaks": 0,
+    "deadline_us": 20000.0,
+    "deadline_misses": 0,
+    "inference_us": {
+      "p50": 710.9375,
+      "p95": 1010.7561999999999,
+      "p99": 1257.8183299999987,
+      "p999": 1984.045881000057,
+      "max": 5624.878
+    },
+    "end_to_end_us": {
+      "p50": 902.7090000000001,
+      "p95": 1262.9062999999999,
+      "p99": 1595.8209899999977,
+      "p999": 2884.508122000039,
+      "max": 6286.16
+    },
+    "accuracy_vs_ground_truth": {
+      "mean_axis_r": 0.9925856840310181,
+      "R2": 0.9841872325502319,
+      "RMSE": 0.0033272932774005073
+    },
+    "cpp_vs_python_reference": {
+      "max_abs": 2.282789229868243e-08,
+      "RMSE": 3.667116671965958e-09
+    }
+  },
+  "runtime_modes": [
+    {
+      "mode": "pytorch_model_only",
+      "n": 10000,
+      "p50_us": 1294.1755,
+      "p95_us": 1938.7114499999996,
+      "p99_us": 2626.476670000001,
+      "p99_9_us": 3537.916287000004,
+      "max_us": 5208.002,
+      "wall_throughput_calls_s": 716.9279375022386,
+      "deadline_misses": 0
+    },
+    {
+      "mode": "onnxruntime_model_only",
+      "n": 10000,
+      "p50_us": 219.80149999999998,
+      "p95_us": 313.55994999999996,
+      "p99_us": 383.2241400000001,
+      "p99_9_us": 498.030625000003,
+      "max_us": 1084.823,
+      "wall_throughput_calls_s": 4306.500830087812,
+      "deadline_misses": 0
+    },
+    {
+      "mode": "pytorch_full_pipeline",
+      "n": 10000,
+      "p50_us": 1335.027,
+      "p95_us": 1793.6969999999997,
+      "p99_us": 2949.153380000001,
+      "p99_9_us": 3855.8794310000076,
+      "max_us": 6294.329,
+      "wall_throughput_calls_s": 702.2354674761751,
+      "deadline_misses": 0
+    },
+    {
+      "mode": "onnxruntime_full_pipeline",
+      "n": 10000,
+      "p50_us": 292.084,
+      "p95_us": 585.3863,
+      "p99_us": 814.5164400000003,
+      "p99_9_us": 2131.7614180000064,
+      "max_us": 5169.878,
+      "wall_throughput_calls_s": 2863.486904200277,
+      "deadline_misses": 0
+    }
+  ],
+  "stream_period_jitter": {
+    "nominal_period_us": 20000.0,
+    "steady_state_signed_error_us": {
+      "n": 29654,
+      "mean": -0.12185937816145982,
+      "std": 363.2893427082469,
+      "min": -7244.423000000001,
+      "p50": -0.3204999999998108,
+      "p90": 338.72670000000113,
+      "p95": 469.37364999999943,
+      "p99": 938.113090000003,
+      "p99_9": 2541.7903550000015,
+      "max": 7482.227999999999
+    },
+    "steady_state_absolute_error_us": {
+      "n": 29654,
+      "mean": 208.01552815808998,
+      "std": 297.83761044175,
+      "min": 0.005000000001018634,
+      "p50": 109.53299999999945,
+      "p90": 489.51390000000106,
+      "p95": 653.8897999999989,
+      "p99": 1408.09736,
+      "p99_9": 3026.1938800000225,
+      "max": 7482.227999999999
+    },
+    "std_steady_state_period_error_us": 363.2893427082469,
+    "jitter_definition": "within-segment completion interval minus nominal input period; reset/seed gap intervals are separately reported"
+  },
+  "sender_pacing": {
+    "within_segment_inter_send_us": {
+      "n": 29654,
+      "mean": 20000.019144499896,
+      "std": 136.87085493274242,
+      "min": 16643.838,
+      "p50": 20000.029,
+      "p90": 20001.7337,
+      "p95": 20003.7661,
+      "p99": 20209.27073,
+      "p99_9": 21514.449420000037,
+      "max": 23353.865
+    },
+    "send_lateness_vs_schedule_us": {
+      "n": 29654,
+      "mean": 14.030625210764146,
+      "std": 101.70275413907959,
+      "min": 1.795,
+      "p50": 4.565,
+      "p90": 5.967,
+      "p95": 8.50535,
+      "p99": 231.08225000000138,
+      "p99_9": 1540.7066150000142,
+      "max": 3665.699
+    },
+    "absolute_period_error_us": {
+      "n": 29654,
+      "mean": 18.720193936737033,
+      "std": 135.5845633444146,
+      "min": 0.0,
+      "p50": 0.6179999999985739,
+      "p90": 3.694999999999709,
+      "p95": 19.90024999999891,
+      "p99": 631.9534500000017,
+      "p99_9": 1819.1696580000862,
+      "max": 3356.1620000000003
+    },
+    "std_period_error_us": 136.87085493274242,
+    "period_definition": "only NRD1 packets within each seeded segment; segment-reset gaps excluded"
+  },
+  "resource_usage": {
+    "n_samples": 615,
+    "server_cpu_percent_one_core": {
+      "n": 615,
+      "mean": 3.4939911427119448,
+      "std": 0.7464069309747747,
+      "min": 0.9997433838720302,
+      "p50": 3.9212033904236563,
+      "p90": 3.9999658235014826,
+      "p95": 4.902406615256109,
+      "p99": 4.999884221581907,
+      "p99_9": 4.999979878878518,
+      "max": 4.999990765007927
+    },
+    "server_rss_bytes": {
+      "n": 615,
+      "mean": 36354590.803252034,
+      "std": 258634.7497268664,
+      "min": 35966976.0,
+      "p50": 36380672.0,
+      "p90": 36667392.0,
+      "p95": 36679680.0,
+      "p99": 36691394.56,
+      "p99_9": 36691968.0,
+      "max": 36691968.0
+    },
+    "peak_sampled_server_rss_bytes": 36691968,
+    "note": "sampled at approximately 1 Hz; not a hardware performance counter"
+  },
+  "limitations": [
+    "CPU timing is hardware/OS/build specific; this report is not a hardware-independent latency guarantee.",
+    "UDP localhost replay is not a remote transport or clinical/implant timing test.",
+    "Repeated replay windows in the 10-minute load test are not independent validation observations.",
+    "External dataset validation and cross-subject/session generalization were not evaluated in this run.",
+    "Report actual latency/deadline misses including failures; do not describe the system as real-time safe solely because mean latency is low."
+  ]
+}

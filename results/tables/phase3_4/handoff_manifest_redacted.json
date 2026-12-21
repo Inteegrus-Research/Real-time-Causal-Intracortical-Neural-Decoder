@@ -1,0 +1,13 @@
+{
+  "phase": "Phase 3\u20134",
+  "protocol": "phase3_4_final_v3_integrity_controls",
+  "output_root": "/kaggle/working/phase3_4_benchmark_final",
+  "phase2_artifact_root": "/kaggle/input/notebooks/<KAGGLE_USER>/project-1-phase-2-dandi-000404-data-pipeline/neural_decoder/artifacts",
+  "sessions": 13,
+  "models": 9,
+  "experiments_expected": 117,
+  "experiments_completed": 117,
+  "primary_candidate": "TCN-V1",
+  "acceptance_status": "PASS",
+  "next_phase": "Phase 5 \u2014 ONNX/TensorRT/C++20 deployment"
+}

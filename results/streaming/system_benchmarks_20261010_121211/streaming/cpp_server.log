@@ -1,0 +1,17 @@
+PHASE 8 C++ DECODER SERVER
+--------------------------
+model      : <LOCAL_HOME>/Research/Real-time Causal Intracortical Neural Decoder/realtime-neural-decoder/deployment/model/tcn_v1.onnx
+channels   : 21
+neural UDP : 127.0.0.1:35625
+telemetry  : 127.0.0.1:35626
+waiting...
+
+PHASE 8 SERVER COMPLETE
+packets       : 30000
+resets        : 345
+bad packets   : 0
+inference P99 : 1257.82 us
+E2E P99       : 1595.82 us
+E2E max       : 6286.16 us
+deadline miss : 0
+✓ PHASE 8 C++ STREAM ACCEPTED

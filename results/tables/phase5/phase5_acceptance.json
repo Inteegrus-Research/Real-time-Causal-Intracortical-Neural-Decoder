@@ -1,0 +1,17 @@
+{
+  "protocol": "phase5_tcn_ablation_v1_context_channel_subject_session_holdout",
+  "phase": "Phase 5 \u2014 temporal-context and channel-reduction ablations",
+  "phase2_sessions_found": 13,
+  "phase2_audit_pass": true,
+  "expected_ablation_runs": 117,
+  "completed_ablation_runs": 117,
+  "expected_context_runs": 39,
+  "completed_context_runs": 39,
+  "expected_channel_subset_runs": 78,
+  "completed_channel_subset_runs": 78,
+  "ablation_failures_recorded": 0,
+  "existing_phase3_4_benchmark_audit_status": "PASS_CSV_STRUCTURE_METRICS",
+  "all_planned_ablation_runs_completed": true,
+  "interpretation_note": "No universal superiority claim is made; compare paired session-level metrics and CIs. Windows are not independent experimental units.",
+  "deployment_note": "Latency values from Kaggle are not a substitute for local C++/ONNX sustained streaming benchmark."
+}

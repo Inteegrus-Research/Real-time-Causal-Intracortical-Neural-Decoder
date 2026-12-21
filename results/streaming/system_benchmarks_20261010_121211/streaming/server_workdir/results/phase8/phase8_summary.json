@@ -1,0 +1,32 @@
+{
+  "packets": 30000,
+  "expected_packets": 30000,
+  "source_order_exact": true,
+  "duplicate_sequences": 0,
+  "sequence_breaks": 0,
+  "deadline_us": 20000.0,
+  "deadline_misses": 0,
+  "inference_us": {
+    "p50": 710.9375,
+    "p95": 1010.7561999999999,
+    "p99": 1257.8183299999987,
+    "p999": 1984.045881000057,
+    "max": 5624.878
+  },
+  "end_to_end_us": {
+    "p50": 902.7090000000001,
+    "p95": 1262.9062999999999,
+    "p99": 1595.8209899999977,
+    "p999": 2884.508122000039,
+    "max": 6286.16
+  },
+  "accuracy_vs_ground_truth": {
+    "mean_axis_r": 0.9925856840310181,
+    "R2": 0.9841872325502319,
+    "RMSE": 0.0033272932774005073
+  },
+  "cpp_vs_python_reference": {
+    "max_abs": 2.282789229868243e-08,
+    "RMSE": 3.667116671965958e-09
+  }
+}

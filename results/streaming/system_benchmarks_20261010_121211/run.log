@@ -1,0 +1,41 @@
+
+============================================================
+NEURAL DECODER FINAL LOCAL SYSTEMS BENCHMARK
+============================================================
+Repository : <LOCAL_HOME>/Research/Real-time Causal Intracortical Neural Decoder/realtime-neural-decoder
+Run ID     : 20261010_121211
+Python     : <LOCAL_HOME>/Research/Real-time Causal Intracortical Neural Decoder/realtime-neural-decoder/../venv/bin/python
+Cycles     : 30000 @ 50 Hz (nominal 10.0 minutes)
+[1/4] Build/check C++ ONNX Runtime server
+-- Configuring done (0.3s)
+-- Generating done (0.3s)
+-- Build files have been written to: <LOCAL_HOME>/Research/Real-time Causal Intracortical Neural Decoder/realtime-neural-decoder/cpp/build_phase8
+ninja: no work to do.
+
+✓ Phase 8 server built: cpp/build_phase8/nrd_stream_server
+[2/4] PyTorch-versus-ONNX equivalence and controlled local CPU latency
+Device: CPU | channels=21 | params=76066 | warmup=500 | repeats=10000
+pytorch_model_only           P50=1294.18 us P99=2626.48 us P99.9=3537.92 us max=5208.00 us throughput=716.9/s
+onnxruntime_model_only       P50=219.80 us P99=383.22 us P99.9=498.03 us max=1084.82 us throughput=4306.5/s
+pytorch_full_pipeline        P50=1335.03 us P99=2949.15 us P99.9=3855.88 us max=6294.33 us throughput=702.2/s
+onnxruntime_full_pipeline    P50=292.08 us P99=814.52 us P99.9=2131.76 us max=5169.88 us throughput=2863.5/s
+
+Saved runtime metrics: <LOCAL_HOME>/Research/Real-time Causal Intracortical Neural Decoder/realtime-neural-decoder/results/system_benchmarks/20261010_121211/runtime
+[3/4] Paced C++/ONNX streaming and resource benchmark
+ERROR: RuntimeError: C++ server emitted zero prediction rows
+Traceback (most recent call last):
+  File "<LOCAL_HOME>/Research/Real-time Causal Intracortical Neural Decoder/realtime-neural-decoder/scripts/benchmark_streaming.py", line 397, in <module>
+    try: raise SystemExit(main())
+                          ^^^^^^
+  File "<LOCAL_HOME>/Research/Real-time Causal Intracortical Neural Decoder/realtime-neural-decoder/scripts/benchmark_streaming.py", line 293, in main
+    if not rows: raise RuntimeError("C++ server emitted zero prediction rows")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: C++ server emitted zero prediction rows
+Traceback (most recent call last):
+  File "<LOCAL_HOME>/Research/Real-time Causal Intracortical Neural Decoder/realtime-neural-decoder/scripts/benchmark_streaming.py", line 397, in <module>
+    try: raise SystemExit(main())
+                          ^^^^^^
+  File "<LOCAL_HOME>/Research/Real-time Causal Intracortical Neural Decoder/realtime-neural-decoder/scripts/benchmark_streaming.py", line 293, in main
+    if not rows: raise RuntimeError("C++ server emitted zero prediction rows")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: C++ server emitted zero prediction rows

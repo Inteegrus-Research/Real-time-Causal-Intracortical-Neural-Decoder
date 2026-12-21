@@ -1,0 +1,13 @@
+{
+  "packets": 1500,
+  "bad_packets": 0,
+  "resets": 8,
+  "deadline_us": 20000.000000,
+  "deadline_misses": 0,
+  "inference_p50_us": 473.992500,
+  "inference_p99_us": 1363.770700,
+  "inference_max_us": 1651.153000,
+  "e2e_p50_us": 615.689500,
+  "e2e_p99_us": 1691.361360,
+  "e2e_max_us": 2553.635000
+}

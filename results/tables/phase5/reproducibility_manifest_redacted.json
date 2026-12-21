@@ -1,0 +1,155 @@
+{
+  "created_utc": "2026-10-10T05:35:09.479725+00:00",
+  "environment": {
+    "created_utc": "2026-10-10T05:08:37.961142+00:00",
+    "python": "3.13.15",
+    "platform": "Linux-6.18.48+-x86_64-with-glibc2.39",
+    "torch": "2.11.0+cu128",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "device": "cuda",
+    "cuda_available": true,
+    "cuda_device_name": "Tesla T4",
+    "protocol": "phase5_tcn_ablation_v1_context_channel_subject_session_holdout",
+    "context_bins": [
+      16,
+      32,
+      64
+    ],
+    "channel_fractions": [
+      0.5,
+      0.25
+    ],
+    "channel_subset_seeds": [
+      42,
+      43,
+      44
+    ],
+    "train_seed": 42,
+    "max_epochs": 15,
+    "patience": 3,
+    "batch_size": 256,
+    "deadline_reference_ms": 20.0,
+    "note": "Kaggle GPU latency/training measurements are not local C++/ONNX deployment benchmarks."
+  },
+  "phase2_artifact_root": "/kaggle/input/datasets/<KAGGLE_USER>/neural-decoder-phase2/artifacts",
+  "sessions": [
+    {
+      "subject": "monk_g",
+      "session": "sub-monk-g_ses-session0",
+      "path": "/kaggle/input/datasets/<KAGGLE_USER>/neural-decoder-phase2/artifacts/monk_g/sub-monk-g_ses-session0"
+    },
+    {
+      "subject": "monk_g",
+      "session": "sub-monk-g_ses-session1",
+      "path": "/kaggle/input/datasets/<KAGGLE_USER>/neural-decoder-phase2/artifacts/monk_g/sub-monk-g_ses-session1"
+    },
+    {
+      "subject": "monk_g",
+      "session": "sub-monk-g_ses-session2",
+      "path": "/kaggle/input/datasets/<KAGGLE_USER>/neural-decoder-phase2/artifacts/monk_g/sub-monk-g_ses-session2"
+    },
+    {
+      "subject": "monk_g",
+      "session": "sub-monk-g_ses-session3",
+      "path": "/kaggle/input/datasets/<KAGGLE_USER>/neural-decoder-phase2/artifacts/monk_g/sub-monk-g_ses-session3"
+    },
+    {
+      "subject": "monk_g",
+      "session": "sub-monk-g_ses-session4",
+      "path": "/kaggle/input/datasets/<KAGGLE_USER>/neural-decoder-phase2/artifacts/monk_g/sub-monk-g_ses-session4"
+    },
+    {
+      "subject": "monk_g",
+      "session": "sub-monk-g_ses-session5",
+      "path": "/kaggle/input/datasets/<KAGGLE_USER>/neural-decoder-phase2/artifacts/monk_g/sub-monk-g_ses-session5"
+    },
+    {
+      "subject": "monk_g",
+      "session": "sub-monk-g_ses-session6",
+      "path": "/kaggle/input/datasets/<KAGGLE_USER>/neural-decoder-phase2/artifacts/monk_g/sub-monk-g_ses-session6"
+    },
+    {
+      "subject": "monk_g",
+      "session": "sub-monk-g_ses-session7",
+      "path": "/kaggle/input/datasets/<KAGGLE_USER>/neural-decoder-phase2/artifacts/monk_g/sub-monk-g_ses-session7"
+    },
+    {
+      "subject": "monk_g",
+      "session": "sub-monk-g_ses-session8",
+      "path": "/kaggle/input/datasets/<KAGGLE_USER>/neural-decoder-phase2/artifacts/monk_g/sub-monk-g_ses-session8"
+    },
+    {
+      "subject": "monk_j",
+      "session": "sub-monk-j_ses-session0",
+      "path": "/kaggle/input/datasets/<KAGGLE_USER>/neural-decoder-phase2/artifacts/monk_j/sub-monk-j_ses-session0"
+    },
+    {
+      "subject": "monk_j",
+      "session": "sub-monk-j_ses-session1",
+      "path": "/kaggle/input/datasets/<KAGGLE_USER>/neural-decoder-phase2/artifacts/monk_j/sub-monk-j_ses-session1"
+    },
+    {
+      "subject": "monk_j",
+      "session": "sub-monk-j_ses-session2",
+      "path": "/kaggle/input/datasets/<KAGGLE_USER>/neural-decoder-phase2/artifacts/monk_j/sub-monk-j_ses-session2"
+    },
+    {
+      "subject": "monk_j",
+      "session": "sub-monk-j_ses-session3",
+      "path": "/kaggle/input/datasets/<KAGGLE_USER>/neural-decoder-phase2/artifacts/monk_j/sub-monk-j_ses-session3"
+    }
+  ],
+  "output_root": "/kaggle/working/phase5_research_experiments",
+  "configuration": {
+    "context_bins": [
+      16,
+      32,
+      64
+    ],
+    "context_seconds": [
+      0.32,
+      0.64,
+      1.28
+    ],
+    "channel_fractions": [
+      0.5,
+      0.25
+    ],
+    "channel_subset_seeds": [
+      42,
+      43,
+      44
+    ],
+    "train_seed": 42,
+    "max_epochs": 15,
+    "patience": 3,
+    "batch_size": 256,
+    "tcn_sizes": [
+      32,
+      64,
+      64,
+      64
+    ],
+    "kernel_size": 3,
+    "dropout": 0.1,
+    "protocol": "phase5_tcn_ablation_v1_context_channel_subject_session_holdout"
+  },
+  "acceptance": {
+    "protocol": "phase5_tcn_ablation_v1_context_channel_subject_session_holdout",
+    "phase": "Phase 5 \u2014 temporal-context and channel-reduction ablations",
+    "phase2_sessions_found": 13,
+    "phase2_audit_pass": true,
+    "expected_ablation_runs": 117,
+    "completed_ablation_runs": 117,
+    "expected_context_runs": 39,
+    "completed_context_runs": 39,
+    "expected_channel_subset_runs": 78,
+    "completed_channel_subset_runs": 78,
+    "ablation_failures_recorded": 0,
+    "existing_phase3_4_benchmark_audit_status": "PASS_CSV_STRUCTURE_METRICS",
+    "all_planned_ablation_runs_completed": true,
+    "interpretation_note": "No universal superiority claim is made; compare paired session-level metrics and CIs. Windows are not independent experimental units.",
+    "deployment_note": "Latency values from Kaggle are not a substitute for local C++/ONNX sustained streaming benchmark."
+  }
+}

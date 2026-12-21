@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "dataset": "DANDI 000404",
+  "subject": "monk_j",
+  "session": "sub-monk-j_ses-session3",
+  "model": "TCN-V1",
+  "channels": 21,
+  "window_bins": 64,
+  "target_rate_hz": 50,
+  "dt_s": 0.02,
+  "parameters": 76066,
+  "tcn": {
+    "sizes": [32, 64, 64, 64],
+    "kernel": 3,
+    "dilations": [1, 2, 4, 8],
+    "dropout": 0.1,
+    "receptive_field_bins": 61,
+    "receptive_field_seconds": 1.22
+  },
+  "preprocessing": [
+    "historical Phase-2 scaled spike counts (count * native_dt)",
+    "sqrt(max(count, 0))",
+    "train-only channel normalization: (x - mu) / sigma"
+  ],
+  "postprocessing": [
+    "velocity normalization reversal: pred * velocity_sigma + velocity_mu"
+  ],
+  "onnx": {
+    "input_name": "input",
+    "output_name": "velocity",
+    "input_shape": [1, 64, 21],
+    "output_shape": [1, 2],
+    "opset": 18
+  },
+  "verification": {
+    "saved_prediction_max_abs_error": 1.1920928955078125e-07,
+    "onnxruntime_max_abs_error": 3.5762786865234375e-07,
+    "raw_reconstruction_max_abs_error": 0.0
+  },
+  "provenance": {
+    "historical_manifest": "deployment/deployment_manifest_historical.json",
+    "correction": "The historical manifest said 'raw spike counts'. Stored counts are scaled by native_dt and are not raw integer counts.",
+    "runtime_parity_source": "results/streaming/system_benchmarks_20261010_121211/runtime/pytorch_onnx_equivalence.json"
+  },
+  "input_contract_note": "The deployed server expects scaled counts in the stored golden range (about 0 to 0.01), not raw integer spike counts."
+}

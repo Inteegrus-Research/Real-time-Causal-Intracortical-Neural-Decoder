@@ -1,0 +1,27 @@
+{
+  "model": "TCN-V1",
+  "channels": 21,
+  "window_bins": 64,
+  "parameters": 76066,
+  "parity_samples": 256,
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "onnx_input_name": "input",
+  "onnx_output_name": "velocity",
+  "onnx_input_shape": [
+    1,
+    64,
+    21
+  ],
+  "onnx_output_shape": [
+    1,
+    2
+  ],
+  "normalized_output_max_abs_error": 7.152557373046875e-07,
+  "normalized_output_rmse": 1.40995922492948e-07,
+  "physical_output_max_abs_error": 1.8764817255600974e-08,
+  "physical_output_rmse": 3.9128971174307026e-09,
+  "tolerance_max_abs": 1e-05,
+  "pass": true
+}

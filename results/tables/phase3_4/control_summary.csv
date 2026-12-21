@@ -1,0 +1,5 @@
+control,audit_subject,audit_session,metric,value,status
+Persistence baseline,monk_j,sub-monk-j_ses-session3,physical_r_mean,0.985777999483048,PASS
+Target smoothness,monk_j,sub-monk-j_ses-session3,vx_lag1_r,0.9771642037126828,INFO
+Shuffled-input,monk_j,sub-monk-j_ses-session3,r_degradation,0.5097369394375886,PASS
+Shuffled-input,monk_j,sub-monk-j_ses-session3,r2_degradation,0.9908508594023346,PASS

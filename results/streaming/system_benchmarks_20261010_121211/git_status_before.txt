@@ -1,0 +1,272 @@
+ D ../../../Documents/industrial_edge_framework/Dockerfile
+ D ../../../Documents/industrial_edge_framework/config/factory_config.yaml
+ D ../../../Documents/industrial_edge_framework/examples/run_experiment.py
+ D ../../../Documents/industrial_edge_framework/logs/simulation.log
+ D ../../../Documents/industrial_edge_framework/logs/training_textile_20251228_163654.log
+ D ../../../Documents/industrial_edge_framework/mlops/pipeline_runner.sh
+ D ../../../Documents/industrial_edge_framework/mlops/rollback_manager.py
+ D ../../../Documents/industrial_edge_framework/mlops/train_fixed_pipeline.py
+ D ../../../Documents/industrial_edge_framework/mlops/train_pipeline.py
+ D ../../../Documents/industrial_edge_framework/mlops/train_research_pipeline.py
+ D ../../../Documents/industrial_edge_framework/paper_figures/figure1_energy_co2.png
+ D ../../../Documents/industrial_edge_framework/paper_figures/figure2_temperature_trajectories.png
+ D ../../../Documents/industrial_edge_framework/paper_figures/figure3_architecture.png
+ D ../../../Documents/industrial_edge_framework/paper_figures/figure4_performance_radar.png
+ D ../../../Documents/industrial_edge_framework/paper_results/experiment_results.json
+ D ../../../Documents/industrial_edge_framework/requirements.txt
+ D ../../../Documents/industrial_edge_framework/run_paper_experiment.py
+ D ../../../Documents/industrial_edge_framework/setup.py
+ D ../../../Documents/industrial_edge_framework/src/__init__.py
+ D ../../../Documents/industrial_edge_framework/src/__init__.py.backup
+ D ../../../Documents/industrial_edge_framework/src/__pycache__/__init__.cpython-313.pyc
+ D ../../../Documents/industrial_edge_framework/src/__pycache__/control_policy.cpython-313.pyc
+ D ../../../Documents/industrial_edge_framework/src/__pycache__/data_ingestion.cpython-313.pyc
+ D ../../../Documents/industrial_edge_framework/src/__pycache__/edge_runtime.cpython-313.pyc
+ D ../../../Documents/industrial_edge_framework/src/__pycache__/generate_plots.cpython-313.pyc
+ D ../../../Documents/industrial_edge_framework/src/__pycache__/models.cpython-313.pyc
+ D ../../../Documents/industrial_edge_framework/src/__pycache__/physics_engine.cpython-313.pyc
+ D ../../../Documents/industrial_edge_framework/src/control_policy.py
+ D ../../../Documents/industrial_edge_framework/src/data_ingestion.py
+ D ../../../Documents/industrial_edge_framework/src/edge_runtime.py
+ D ../../../Documents/industrial_edge_framework/src/generate_plots.py
+ D ../../../Documents/industrial_edge_framework/src/models.py
+ D ../../../Documents/industrial_edge_framework/src/physics_engine.py
+ D ../../../Projects/PNPL/CricketFace/.gitignore
+ D ../../../Projects/PNPL/CricketFace/README.md
+ D ../../../Projects/PNPL/CricketFace/README_KAGGLE_TRAINING.md
+ D ../../../Projects/PNPL/CricketFace/app.py
+ D ../../../Projects/PNPL/CricketFace/cricketface_kaggle_single_cell.py
+ D ../../../Projects/PNPL/CricketFace/dataset/README.md
+ D ../../../Projects/PNPL/CricketFace/dataset/players/PUT_IMAGES_HERE.txt
+ D ../../../Projects/PNPL/CricketFace/predict.py
+ D ../../../Projects/PNPL/CricketFace/requirements.txt
+ D ../../../Projects/PNPL/CricketFace/src/__init__.py
+ D ../../../Projects/PNPL/CricketFace/src/classifier.py
+ D ../../../Projects/PNPL/CricketFace/src/features.py
+ D ../../../Projects/PNPL/CricketFace/src/preprocessing.py
+ D ../../../Projects/PNPL/CricketFace/train.py
+ D ../../../Projects/PNPL/PyAssist_Project/.gitignore
+ D ../../../Projects/PNPL/PyAssist_Project/LICENSE
+ D ../../../Projects/PNPL/PyAssist_Project/README.md
+ D ../../../Projects/PNPL/PyAssist_Project/app.py
+ D ../../../Projects/PNPL/PyAssist_Project/data/python_knowledge.json
+ D ../../../Projects/PNPL/PyAssist_Project/requirements.txt
+ D ../../../Projects/PNPL/PyAssist_Project/run.py
+ D ../../../Projects/PNPL/PyAssist_Project/src/__init__.py
+ D ../../../Projects/PNPL/PyAssist_Project/src/chatbot.py
+ D ../../../Projects/PNPL/PyAssist_Project/tests/test_chatbot.py
+ D ../../../Projects/PNPL/ResumeRanker_Project/.gitignore
+ D ../../../Projects/PNPL/ResumeRanker_Project/README.md
+ D ../../../Projects/PNPL/ResumeRanker_Project/app.py
+ D ../../../Projects/PNPL/ResumeRanker_Project/assets/README.md
+ D ../../../Projects/PNPL/ResumeRanker_Project/data/sample_job_description.txt
+ D ../../../Projects/PNPL/ResumeRanker_Project/data/sample_resumes/README.md
+ D ../../../Projects/PNPL/ResumeRanker_Project/data/sample_resumes/candidate_01.docx
+ D ../../../Projects/PNPL/ResumeRanker_Project/data/sample_resumes/candidate_02.docx
+ D ../../../Projects/PNPL/ResumeRanker_Project/data/sample_resumes/candidate_03.docx
+ D ../../../Projects/PNPL/ResumeRanker_Project/data/sample_resumes/candidate_04.docx
+ D ../../../Projects/PNPL/ResumeRanker_Project/data/skills.json
+ D ../../../Projects/PNPL/ResumeRanker_Project/requirements.txt
+ D ../../../Projects/PNPL/ResumeRanker_Project/src/__init__.py
+ D ../../../Projects/PNPL/ResumeRanker_Project/src/education_extractor.py
+ D ../../../Projects/PNPL/ResumeRanker_Project/src/experience_extractor.py
+ D ../../../Projects/PNPL/ResumeRanker_Project/src/ranking.py
+ D ../../../Projects/PNPL/ResumeRanker_Project/src/resume_parser.py
+ D ../../../Projects/PNPL/ResumeRanker_Project/src/similarity.py
+ D ../../../Projects/PNPL/ResumeRanker_Project/src/skill_extractor.py
+ D ../../../Projects/PNPL/ResumeRanker_Project/src/text_preprocessor.py
+ D ../../../Projects/openenv-paperbench/.gitignore
+ D ../../../Projects/optimiser_project/README.md
+ D ../../../Projects/optimiser_project/code_base.txt
+ D ../../../Projects/optimiser_project/data/.~lock.observations.csv#
+ D ../../../Projects/optimiser_project/data/observations.csv
+ D ../../../Projects/optimiser_project/requirements.txt
+ D ../../../Projects/optimiser_project/results/T_vs_distance.pdf
+ D ../../../Projects/optimiser_project/results/T_vs_distance.png
+ D ../../../Projects/optimiser_project/results/convergence_plot.pdf
+ D ../../../Projects/optimiser_project/results/convergence_plot.png
+ D ../../../Projects/optimiser_project/results/distance_map.pdf
+ D ../../../Projects/optimiser_project/results/distance_map.png
+ D ../../../Projects/optimiser_project/results/feasibility_proxy.pdf
+ D ../../../Projects/optimiser_project/results/feasibility_proxy.png
+ D ../../../Projects/optimiser_project/results/gp_mean_local.pdf
+ D ../../../Projects/optimiser_project/results/gp_mean_local.png
+ D ../../../Projects/optimiser_project/results/last_suggestion.txt
+ D ../../../Projects/optimiser_project/results/loo_parity.pdf
+ D ../../../Projects/optimiser_project/results/loo_parity.png
+ D ../../../Projects/optimiser_project/results/screenshots/51e03fa8-5b27-4392-94e1-a0f352b59fea
+ D ../../../Projects/optimiser_project/results/screenshots/5de845fa-47de-464d-b303-5e9d28cd1b18
+ D ../../../Projects/optimiser_project/results/screenshots/6dbd0ee1-b7b1-46e4-82b1-183421f1a948
+ D ../../../Projects/optimiser_project/results/screenshots/890b736e-2e93-4caa-8bc6-2fd663e8146c
+ D ../../../Projects/optimiser_project/results/screenshots/90e95d4a-a4f6-4a86-a186-eeaf0a6223d4
+ D ../../../Projects/optimiser_project/results/screenshots/9bcf8b79-ab50-453b-b7a3-6cc9ddc8ca90
+ D ../../../Projects/optimiser_project/results/screenshots/9dbc5124-10be-422c-a652-140d0610a066
+ D ../../../Projects/optimiser_project/results/screenshots/afcdfbbd-93b9-4f26-b864-4379703e396e
+ D ../../../Projects/optimiser_project/results/screenshots/bccd61e6-a7bf-4eec-b35d-60e4b9d85d6f
+ D ../../../Projects/optimiser_project/results/screenshots/cfb169a1-0d36-4207-86c2-94d4bc4b5344
+ D ../../../Projects/optimiser_project/results/screenshots/d5f3548e-8829-4143-be68-1ed50a33ec2e
+ D ../../../Projects/optimiser_project/results/screenshots/dbb3142d-f4db-4bdd-b177-44e4e8f57e72
+ D ../../../Projects/optimiser_project/results/screenshots/fe1b943f-d552-4f67-9151-7d5dfe78e53c
+ D ../../../Projects/optimiser_project/run.sh
+ D ../../../Projects/optimiser_project/src/__init__.py
+ D ../../../Projects/optimiser_project/src/__pycache__/__init__.cpython-311.pyc
+ D ../../../Projects/optimiser_project/src/__pycache__/__init__.cpython-314.pyc
+ D ../../../Projects/optimiser_project/src/__pycache__/acquisition.cpython-311.pyc
+ D ../../../Projects/optimiser_project/src/__pycache__/acquisition.cpython-314.pyc
+ D ../../../Projects/optimiser_project/src/__pycache__/constraint_boundary_analysis.cpython-314.pyc
+ D ../../../Projects/optimiser_project/src/__pycache__/diagnostics.cpython-311.pyc
+ D ../../../Projects/optimiser_project/src/__pycache__/diagnostics.cpython-314.pyc
+ D ../../../Projects/optimiser_project/src/__pycache__/feasibility_proxy.cpython-314.pyc
+ D ../../../Projects/optimiser_project/src/__pycache__/gp_model.cpython-311.pyc
+ D ../../../Projects/optimiser_project/src/__pycache__/gp_model.cpython-314.pyc
+ D ../../../Projects/optimiser_project/src/__pycache__/print_gp_stats.cpython-314.pyc
+ D ../../../Projects/optimiser_project/src/__pycache__/runner.cpython-311.pyc
+ D ../../../Projects/optimiser_project/src/__pycache__/runner.cpython-314.pyc
+ D ../../../Projects/optimiser_project/src/acquisition.py
+ D ../../../Projects/optimiser_project/src/constraint_boundary_analysis.py
+ D ../../../Projects/optimiser_project/src/diagnostics.py
+ D ../../../Projects/optimiser_project/src/feasibility_proxy.py
+ D ../../../Projects/optimiser_project/src/feasibility_proxy_advanced.py
+ D ../../../Projects/optimiser_project/src/gp_model.py
+ D ../../../Projects/optimiser_project/src/print_gp_stats.py
+ D ../../../Projects/optimiser_project/src/runner.py
+ D ../../../Projects/optimiser_project/src/sensitivity_analysis.py
+ D ../../../Projects/optimiser_project/src/utils.py
+?? ../../../.Xilinx/
+?? ../../../.anaconda/
+?? ../../../.antigravity/
+?? ../../../.aws/
+?? ../../../.bash_history
+?? ../../../.bash_logout
+?? ../../../.bash_profile
+?? ../../../.bashrc
+?? ../../../.cache/
+?? ../../../.cargo/
+?? ../../../.conda/
+?? ../../../.condarc
+?? ../../../.config/
+?? ../../../.designer/
+?? ../../../.dotnet/
+?? ../../../.espressif/
+?? ../../../.gemini/
+?? ../../../.gitconfig
+?? ../../../.gnupg/
+?? ../../../.icons/
+?? ../../../.ipython/
+?? ../../../.irb_history
+?? ../../../.java/
+?? ../../../.kaggle/
+?? ../../../.keras/
+?? ../../../.local/
+?? ../../../.mozilla/
+?? ../../../.npm/
+?? ../../../.oh-my-zsh/
+?? ../../../.ollama/
+?? ../../../.pki/
+?? ../../../.profile
+?? ../../../.pulse-cookie
+?? ../../../.purple/
+?? ../../../.pyenv/
+?? ../../../.python-version
+?? ../../../.python_history
+?? ../../../.python_history-23050.tmp
+?? ../../../.ssh/
+?? ../../../.steam/
+?? ../../../.steampath
+?? ../../../.steampid
+?? ../../../.streamlit/
+?? ../../../.themes/
+?? ../../../.var/
+?? ../../../.viminfo
+?? ../../../.vscode/
+?? ../../../.wget-hsts
+?? ../../../.zcompdump
+?? ../../../.zcompdump-arch-5.9.1
+?? ../../../.zcompdump-arch-5.9.1.zwc
+?? ../../../.zcompdump-arch-5.9.2
+?? ../../../.zcompdump-arch-5.9.2.zwc
+?? ../../../.zen/
+?? ../../../.zotero/
+?? ../../../.zprofile
+?? ../../../.zprofile-backup
+?? ../../../.zprofile-backup~
+?? ../../../.zsh_history
+?? ../../../.zshrc
+?? ../../../.zshrc-backup
+?? ../../../.zshrc-backup~
+?? ../../../.zshrc.pre-oh-my-zsh
+?? ../../../Arch-Hyprland/
+?? ../../../Code/
+?? "../../../Documents/AIML_Algorithms_and_Applications_in_VLSI_Design_an - Paper Work.pdf"
+?? "../../../Documents/Absolutely I went through.txt"
+?? ../../../Documents/Book_Chapters/
+?? ../../../Documents/CUDA_C_Programming_Guide.pdf
+?? "../../../Documents/Curriculum Draft.pdf"
+?? "../../../Documents/ECE Syllabus.pdf"
+?? "../../../Documents/Edge ML/"
+?? "../../../Documents/Effective Modern C++ - Scott_Meyers_Effective_Modern_C++.pdf"
+?? "../../../Documents/GATE DA.jpeg"
+?? "../../../Documents/Job or Jobless ?.xlsx"
+?? "../../../Documents/KGAT 9bd587c08a5c097e58219229e96509ce.txt"
+?? "../../../Documents/Keerthi Kumar K J Resume.pdf"
+?? ../../../Documents/KeerthiKumar_Amazon_ML.pdf
+?? ../../../Documents/LTspice/
+?? "../../../Documents/Markdown to PDF 2.pdf"
+?? ../../../Documents/Neuralink_System_Design_Hardware/
+?? "../../../Documents/Obsidian Vault/"
+?? ../../../Documents/Res.pdf
+?? ../../../Documents/Ricing.odt
+?? ../../../Documents/SoC_Pap-1.pdf
+?? ../../../Documents/SoC_Pap.pdf
+?? "../../../Documents/Temporary Res.pdf"
+?? "../../../Documents/The Craft of Scientific Writing.pdf"
+?? "../../../Documents/Yes This evaluation criteria.txt"
+?? ../../../Documents/cuda-programming-guide.pdf
+?? "../../../Documents/our logo.jpeg"
+?? ../../../Documents/patent_e-bill.pdf
+?? ../../../Downloads/
+?? ../../../EAGLE/
+?? ../../../Miniconda3-latest-Linux-x86_64.sh
+?? ../../../Pictures/
+?? ../../../Projects/.gnome-builder/
+?? ../../../Projects/Apnea/
+?? ../../../Projects/EcoSync-Lite/
+?? "../../../Projects/Frugal Cardiopulmonary Sensor Fusion/"
+?? "../../../Projects/IV - II PoK/"
+?? "../../../Projects/IV Unit - I PoK(true)/"
+?? ../../../Projects/Neuralink_System_Design_Hardware/
+?? ../../../Projects/NeuroSoC/
+?? "../../../Projects/PNPL/Keerhi-Kumar-K-J AIML & DS Batch-21.zip"
+?? "../../../Projects/Recall-1000 NeuroHack/"
+?? ../../../Projects/Sih/
+?? ../../../Projects/Synapse_Challenge/
+?? ../../../Projects/TMMC/
+?? ../../../Projects/Winning/
+?? ../../../Projects/aws-ai-service-showcase/
+?? ../../../Projects/india-runs-redrob/
+?? ../../../Projects/memory-hybrid-retrieval/
+?? ../../../Projects/neurosystems-leetcode/
+?? ../../../Projects/one_above_all/
+?? ../../../Projects/smart-border-sim/
+?? ../../
+?? ../../../Videos/
+?? ../../../Zotero/
+?? ../../../dots-hyprland/
+?? ../../../esp-idf/
+?? ../../../esp-ppq-env/
+?? ../../../esp/
+?? ../../../go/
+?? ../../../ii-original-dots-backup/
+?? ../../../installLibs.sh_2025-12-02_15-25-13
+?? ../../../miniconda3/
+?? ../../../my-env/
+?? ../../../nothing.jpg
+?? ../../../openenv-paperbench/
+?? ../../../output.txt
+?? ../../../pandoc-3.9.0.2-linux-amd64.tar.gz
+?? ../../../pandoc-3.9.0.2/
+?? ../../../paru-bin/
+?? ../../../paru/
+?? ../../../vivado.jou
+?? ../../../vivado.log
+?? ../../../yay/

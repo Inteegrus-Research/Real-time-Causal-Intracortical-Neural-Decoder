@@ -1,0 +1,181 @@
+{
+  "environment": {
+    "timestamp_local": "2026-10-10 12:12:52+0530",
+    "platform": "Linux-7.2.8-arch1-2-x86_64-with-glibc2.44",
+    "machine": "x86_64",
+    "processor": "",
+    "python": "3.11.14 (main, Feb  8 2026, 00:52:05) [GCC 15.2.1 20251112]",
+    "numpy": "2.4.6",
+    "torch": "2.14.1+cpu",
+    "onnxruntime": "1.30.0",
+    "onnxruntime_providers": [
+      "CPUExecutionProvider"
+    ],
+    "cpu_count_logical": 4,
+    "torch_num_threads": 1,
+    "torch_num_interop_threads": 1,
+    "ort_intra_op_threads": 1,
+    "ort_inter_op_threads": 1,
+    "raw_windows_shape": [
+      2368,
+      64,
+      21
+    ],
+    "deadline_ms": 20.0,
+    "warmup_calls_per_mode": 500,
+    "repeats_per_mode": 10000,
+    "runtime_scope": "single-sample local CPU inference; UDP/server timing measured separately"
+  },
+  "equivalence": {
+    "model": "TCN-V1",
+    "channels": 21,
+    "window_bins": 64,
+    "parameters": 76066,
+    "parity_samples": 256,
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "onnx_input_name": "input",
+    "onnx_output_name": "velocity",
+    "onnx_input_shape": [
+      1,
+      64,
+      21
+    ],
+    "onnx_output_shape": [
+      1,
+      2
+    ],
+    "normalized_output_max_abs_error": 7.152557373046875e-07,
+    "normalized_output_rmse": 1.40995922492948e-07,
+    "physical_output_max_abs_error": 1.8764817255600974e-08,
+    "physical_output_rmse": 3.9128971174307026e-09,
+    "tolerance_max_abs": 1e-05,
+    "pass": true
+  },
+  "benchmarks": {
+    "pytorch_model_only": {
+      "n": 10000,
+      "latency_us": {
+        "mean": 1392.9733680000002,
+        "std": 286.7412273941362,
+        "min": 1171.647,
+        "p50": 1294.1755,
+        "p90": 1607.1154000000001,
+        "p95": 1938.7114499999996,
+        "p99": 2626.476670000001,
+        "p99_9": 3537.916287000004,
+        "max": 5208.002
+      },
+      "latency_jitter": {
+        "definition": "successive measured call-latency differences; not input stream period jitter",
+        "mean_abs_delta_us": 131.45631373137311,
+        "p95_abs_delta_us": 440.1482000000001,
+        "p99_abs_delta_us": 924.70386,
+        "std_delta_us": 222.86698504775805
+      },
+      "deadline_ms": 20.0,
+      "deadline_misses": 0,
+      "deadline_miss_rate": 0.0,
+      "wall_elapsed_s": 13.948403287002293,
+      "wall_throughput_calls_s": 716.9279375022386,
+      "process_cpu_s": 13.816945772,
+      "average_cpu_cores_used": 0.9905754434900237,
+      "peak_rss_kib_linux": 294804,
+      "mode": "pytorch_model_only"
+    },
+    "onnxruntime_model_only": {
+      "n": 10000,
+      "latency_us": {
+        "mean": 231.34473709999997,
+        "std": 36.56510863907507,
+        "min": 206.36,
+        "p50": 219.80149999999998,
+        "p90": 263.18660000000006,
+        "p95": 313.55994999999996,
+        "p99": 383.2241400000001,
+        "p99_9": 498.030625000003,
+        "max": 1084.823
+      },
+      "latency_jitter": {
+        "definition": "successive measured call-latency differences; not input stream period jitter",
+        "mean_abs_delta_us": 12.241155415541554,
+        "p95_abs_delta_us": 58.095099999999995,
+        "p99_abs_delta_us": 108.08504,
+        "std_delta_us": 27.231728482313716
+      },
+      "deadline_ms": 20.0,
+      "deadline_misses": 0,
+      "deadline_miss_rate": 0.0,
+      "wall_elapsed_s": 2.3220708400040166,
+      "wall_throughput_calls_s": 4306.500830087812,
+      "process_cpu_s": 2.320101710000003,
+      "average_cpu_cores_used": 0.9991519940003164,
+      "peak_rss_kib_linux": 297236,
+      "mode": "onnxruntime_model_only"
+    },
+    "pytorch_full_pipeline": {
+      "n": 10000,
+      "latency_us": {
+        "mean": 1422.1855568,
+        "std": 292.1112355662233,
+        "min": 1209.126,
+        "p50": 1335.027,
+        "p90": 1570.8419,
+        "p95": 1793.6969999999997,
+        "p99": 2949.153380000001,
+        "p99_9": 3855.8794310000076,
+        "max": 6294.329
+      },
+      "latency_jitter": {
+        "definition": "successive measured call-latency differences; not input stream period jitter",
+        "mean_abs_delta_us": 106.43498569856986,
+        "p95_abs_delta_us": 326.863,
+        "p99_abs_delta_us": 701.7701800000016,
+        "std_delta_us": 177.96549608136056
+      },
+      "deadline_ms": 20.0,
+      "deadline_misses": 0,
+      "deadline_miss_rate": 0.0,
+      "wall_elapsed_s": 14.24023773099907,
+      "wall_throughput_calls_s": 702.2354674761751,
+      "process_cpu_s": 14.039421327,
+      "average_cpu_cores_used": 0.9858979598660829,
+      "peak_rss_kib_linux": 299796,
+      "mode": "pytorch_full_pipeline"
+    },
+    "onnxruntime_full_pipeline": {
+      "n": 10000,
+      "latency_us": {
+        "mean": 347.175442,
+        "std": 167.67499155667548,
+        "min": 222.883,
+        "p50": 292.084,
+        "p90": 512.8648000000001,
+        "p95": 585.3863,
+        "p99": 814.5164400000003,
+        "p99_9": 2131.7614180000064,
+        "max": 5169.878
+      },
+      "latency_jitter": {
+        "definition": "successive measured call-latency differences; not input stream period jitter",
+        "mean_abs_delta_us": 52.9648905890589,
+        "p95_abs_delta_us": 159.95630000000014,
+        "p99_abs_delta_us": 540.7938000000004,
+        "std_delta_us": 158.8035511458169
+      },
+      "deadline_ms": 20.0,
+      "deadline_misses": 0,
+      "deadline_miss_rate": 0.0,
+      "wall_elapsed_s": 3.4922457599968766,
+      "wall_throughput_calls_s": 2863.486904200277,
+      "process_cpu_s": 3.3126397159999996,
+      "average_cpu_cores_used": 0.9485700445099724,
+      "peak_rss_kib_linux": 302356,
+      "mode": "onnxruntime_full_pipeline"
+    }
+  },
+  "memory": {
+    "note": "psutil unavailable; peak RSS remains in each mode: No module named 'psutil'"
+  }
+}
