@@ -4,12 +4,6 @@ A research repository for session-specific decoding of 2-D cursor velocity from
 intracortical spike counts on DANDI 000404, with an offline benchmark, a
 robustness/ablation study, and a local CPU streaming demonstration.
 
-> **Status:** this is a Stage-2 reconstruction and packaging of an existing
-> research project. The historical results and selected evidence are included.
-> The new Python package and scripts were extracted from historical notebooks
-> and scripts, but they were **not re-executed** during Stage 2. Read
-> `REPRODUCIBILITY_STATUS.md` and `audit/` before relying on any number.
-
 ---
 
 ## 1. Scientific motivation
